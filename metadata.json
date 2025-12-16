@@ -1,0 +1,5 @@
+{
+  "name": "ViralArc Creator",
+  "description": "A specialized content generation tool for creators to build viral carousels with psychological hooks, utilizing Gemini for text and image generation.",
+  "requestFramePermissions": []
+}
